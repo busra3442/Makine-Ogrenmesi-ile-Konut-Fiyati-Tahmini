@@ -34,4 +34,8 @@ Bu proje; ham konut ilan verilerini işlenebilir hale getirerek, regresyon model
 - **Makine Öğrenmesi:** Scikit-Learn
 
 ---
+## 📈 Kullanılan Veri Seti
+https://www.kaggle.com/datasets/cabbar14ylnce/trkiye-home-price-data
 
+## ⌨️ Projemi Anlattığım Medium Yazım
+https://medium.com/@busrasevindik182/makine-%C3%B6%C4%9Frenmesi-ile-konut-fiyat-tahmini-u%C3%A7tan-uca-veri-bilimi-projesi-4797cd7fbed1?sharedUserId=busrasevindik182
